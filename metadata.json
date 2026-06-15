@@ -1,0 +1,6 @@
+{
+  "name": "Task Manager",
+  "description": "A modern and professional task management web application with comprehensive CRUD features, search, sorting, statistics, and user authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
